@@ -11,6 +11,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Absorbed Dependabot PR #23 (`hono` 4.13.13 → 4.13.21) via the above fix; the PR will auto-close.
 - Bumped `@types/node` 26.6.6 → 26.6.11 and `vitest` 5.1.1 → 5.1.2 (patch, within existing ranges) as part of routine dependency maintenance.
 - Fixed a critical transitive advisory via `npm audit fix`: `cross-spawn` bumped to a patched version, resolving GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f. `npm audit` is clean (0 vulnerabilities). No outdated patch/minor bumps were available (`npm outdated` empty); no open Dependabot PRs; GitHub Actions pins already current.
+- Routine weekly maintenance: `npm audit` (both `--omit=dev --audit-level=moderate` and `--audit-level=high`) is clean (0 vulnerabilities, no fix needed). Bumped `@types/node` 26.6.11 → 26.6.12 and `tsx` 4.23.15 → 4.23.16 (patch, within existing ranges). No open Dependabot PRs; GitHub Actions pins (`actions/checkout@v7`, `actions/setup-node@v7`) already current.
 
 ## [0.4.1] - 2026-11-23
 

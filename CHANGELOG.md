@@ -12,6 +12,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Bumped `@types/node` 26.6.6 → 26.6.11 and `vitest` 5.1.1 → 5.1.2 (patch, within existing ranges) as part of routine dependency maintenance.
 - Fixed a critical transitive advisory via `npm audit fix`: `cross-spawn` bumped to a patched version, resolving GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f. `npm audit` is clean (0 vulnerabilities). No outdated patch/minor bumps were available (`npm outdated` empty); no open Dependabot PRs; GitHub Actions pins already current.
 - Routine weekly maintenance: `npm audit` (both `--omit=dev --audit-level=moderate` and `--audit-level=high`) is clean (0 vulnerabilities, no fix needed). Bumped `@types/node` 26.6.11 → 26.6.12 and `tsx` 4.23.15 → 4.23.16 (patch, within existing ranges). No open Dependabot PRs; GitHub Actions pins (`actions/checkout@v7`, `actions/setup-node@v7`) already current.
+- Routine weekly maintenance: `npm audit` (both `--omit=dev --audit-level=moderate` and `--audit-level=high`) is clean (0 vulnerabilities, no fix needed). Bumped `@modelcontextprotocol/sdk` 1.32.2 → 1.32.3 and `typescript` 7.0.2 → 7.1.2 (patch, within existing ranges). No open Dependabot PRs (the two open PRs on main are human feature branches, not Dependabot); GitHub Actions pins (`actions/checkout@v7`, `actions/setup-node@v7`, `codeql-action@v4`, `gitleaks-action@v3`, `action-gh-release@v3`) already current.
 
 ## [0.4.1] - 2026-11-23
 
